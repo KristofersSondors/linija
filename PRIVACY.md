@@ -14,4 +14,5 @@
 - **`scripting`**: Injects the isolated Shadow DOM measurement overlay into the active tab upon user activation.
 
 ## Contact
-If you have questions, open an issue at [github.com/KristofersSondors/linija](https://github.com/KristofersSondors/linija).
+Built by **Kristofers Sondors** & **[Beminas SIA](https://beminas.com)**.
+If you have questions, open an issue at [github.com/KristofersSondors/linija](https://github.com/KristofersSondors/linija) or visit [beminas.com](https://beminas.com).

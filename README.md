@@ -1,6 +1,6 @@
 # Līnija
 
-**Līnija** (*Latvian for "Line"*) is a zero-dependency Chrome & Edge Manifest V3 extension for developers and designers to visually inspect spacing, measure pixel distances between elements, check typography & box models, copy CSS, and extract any webpage's color palette & font stack.
+**Līnija** (*Latvian for "Line"*) is a zero-dependency Chrome & Edge Manifest V3 extension by **Kristofers Sondors** & **[Beminas SIA](https://beminas.com)** for developers and designers to visually inspect spacing, measure pixel distances between elements, check typography & box models, copy CSS, and extract any webpage's color palette & font stack.
 
 **[Download linija-v1.0.0.zip (Chrome Web Store Ready)](https://github.com/KristofersSondors/linija/releases/latest)** · **[Privacy Policy](./PRIVACY.md)**
 
