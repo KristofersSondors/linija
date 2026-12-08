@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "author": "Kristofers Sondors & Beminas SIA",
   "homepage_url": "https://beminas.com",
-  "description": "Minimalist developer & designer inspector by Kristofers Sondors & Beminas SIA: measure pixel distances between elements, inspect typography & box model, copy CSS, and extract page palettes.",
+  "description": "Visual CSS inspector, spacing ruler, box model, typography & page color palette — 100% local by Kristofers Sondors & Beminas SIA.",
   "permissions": ["activeTab", "scripting"],
   "icons": {
     "16": "icons/icon16.png",
